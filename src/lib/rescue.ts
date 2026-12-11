@@ -1,0 +1,18 @@
+export const rescueNumbers: { country: string; number: string; note?: string }[] = [
+  { country: 'Bosnia & Herzegovina', number: '112 / GSS 061 615 112', note: 'GSS — Mountain Rescue Service' },
+  { country: 'Switzerland', number: '1414', note: 'Rega — Swiss Air Rescue' },
+  { country: 'EU-wide', number: '112' },
+  { country: 'Italy', number: '112' },
+  { country: 'France', number: '112 / PGHM' },
+  { country: 'Germany', number: '112' },
+  { country: 'Austria', number: '140', note: 'ÖAMTC / Bergrettung' },
+  { country: 'Spain', number: '112' },
+  { country: 'Slovenia', number: '112' },
+  { country: 'Croatia', number: '112 / HGSS' },
+  { country: 'Montenegro', number: '112' },
+  { country: 'Serbia', number: '112 / GSS' },
+  { country: 'USA', number: '911' },
+  { country: 'Canada', number: '911' },
+  { country: 'UK', number: '999 / 112' },
+  { country: 'Norway', number: '112' },
+];
