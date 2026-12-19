@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap');
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior-y: contain;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 font-body antialiased;
+  background-image: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.08), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Leaflet dark overlay tweaks */
+.leaflet-container {
+  background: #1e293b;
+  font-family: inherit;
+}
+.leaflet-control-attribution {
+  background: rgba(2, 6, 23, 0.7) !important;
+  color: #94a3b8 !important;
+}
+.leaflet-control-attribution a {
+  color: #6ee7b7 !important;
+}
+.leaflet-bar a {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-color: #334155 !important;
+}
+
+/* Route drawing cursor hint */
+.gpx-cursor {
+  cursor: crosshair;
+}
+
+input[type='range'] {
+  @apply accent-emerald-500;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 rounded-full;
+}
+
+/* Battery Saver: pure OLED black theme */
+html.oled {
+  filter: none;
+}
+html.oled body.oled-body,
+html.oled body.oled-body * {
+  border-color-scheme: dark;
+}
+html.oled body.oled-body {
+  background-image: none;
+  background-color: #000000 !important;
+}
+html.oled body.oled-body .bg-slate-950,
+html.oled body.oled-body .bg-slate-900\/80,
+html.oled body.oled-body .bg-slate-800\/60,
+html.oled body.oled-body .bg-slate-800\/80,
+html.oled body.oled-body .bg-slate-800\/40,
+html.oled body.oled-body .bg-slate-800 {
+  background-color: #000000 !important;
+}
+html.oled body.oled-body .bg-slate-800\/60:hover {
+  background-color: #0a0a0a !important;
+}
+html.oled body.oled-body .border-slate-700,
+html.oled body.oled-body .border-slate-800,
+html.oled body.oled-body .border-slate-700\/60,
+html.oled body.oled-body .border-slate-700\/50 {
+  border-color: #1a1a1a !important;
+}
