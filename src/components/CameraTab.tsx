@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import {
   Camera, CloudSun, Sprout, Signpost, StickyNote, ScanEye, RotateCcw,
-  Save, Send, ShieldAlert, Footprints, MessageCircle, 
+  Save, Send, ShieldAlert, Footprints, MessageCircle, Footprint,
 } from 'lucide-react';
 import { Card, SectionTitle, RiskBadge, Spinner, Alert, TextArea, TextField } from '@/components/ui';
 import { callGemini, languageDirective, GeminiError, fileToDataUrl, dataUrlParts } from '@/lib/gemini';
@@ -311,7 +311,7 @@ function buildScanPrompt(mode: ScanMode, note: string, lang: Lang): string {
       : 'Analyze trail signs, terrain features, or hiking gear shown: readability, correctness, terrain hazards, gear condition.';
   const gearText =
     mode === 'gear'
-      ? ' Inspect boot soles and gear condition closely: tread wear percentage, worn-out lugs or cracks, sole delamination, lace/strap wear, and whether this gear is still safe for the next hike or needs replacing.' : '';
+      ? ' Inspect boot soles and gear condition closely: tread wear percentage, worn-out lugs or cracks, sole delamination, lace/strap wear, and whether this gear is still safe for the next hike or needs replacing.';
   return `You are an expert mountain guide reviewing a photo a hiker took on the trail. ${modeText}${gearText}
 ${note ? `Hiker's note: "${note}"` : ''}
 
