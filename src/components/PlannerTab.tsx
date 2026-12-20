@@ -3,7 +3,7 @@ import {
   Mountain, MapPin, Droplets, Sunset, Sunrise, Wind, CloudRain, Zap, Thermometer,
   Backpack, Scale, Dog, Users, StickyNote, Sparkles, ShieldAlert, ListChecks,
   Route, Save, AlertTriangle, Clock, Lightbulb, Package, Timer, Flame, Cookie,
-   Ruler,
+   Signpost, Ruler,
 } from 'lucide-react';
 import { Card, SectionTitle, RiskBadge, Spinner, StatTile, Toggle, Alert, TextField, TextArea, SelectField } from '@/components/ui';
 import { callGemini, languageDirective, GeminiError, copyText, shareOrCopy } from '@/lib/gemini';
