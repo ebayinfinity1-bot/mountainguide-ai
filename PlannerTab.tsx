@@ -192,7 +192,7 @@ export function PlannerTab({ lang, onSaved }: Props) {
             <TextField label={t.routeDistance} value={routeKm} onChange={setRouteKm} inputMode="decimal" />
             <TextField label={t.elevGain} value={routeGain} onChange={setRouteGain} inputMode="numeric" />
           </div>
-          <p className="text-[11px] text-slate-500"><Signs size={11} className="mr-1 inline" />{t.routeHint}</p>
+          <p className="text-[11px] text-slate-500"><Signpost size={11} className="mr-1 inline" />{t.routeHint}</p>
           <TextArea label={t.note} value={form.note} onChange={(v) => set('note', v)} placeholder={t.notePh} />
           <div className="flex gap-2">
             <button
