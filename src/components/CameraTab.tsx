@@ -1,8 +1,9 @@
 import { useRef, useState } from 'react';
 import {
   Camera, CloudSun, Sprout, Signpost, StickyNote, ScanEye, RotateCcw,
-  Save, Send, ShieldAlert, Footprints, MessageCircle, Footprint,
+  Save, Send, ShieldAlert, Footprints, MessageCircle, 
 } from 'lucide-react';
+const Footprint = Footprints;
 import { Card, SectionTitle, RiskBadge, Spinner, Alert, TextArea, TextField } from '@/components/ui';
 import { callGemini, languageDirective, GeminiError, fileToDataUrl, dataUrlParts } from '@/lib/gemini';
 import { storage, uid } from '@/lib/storage';
