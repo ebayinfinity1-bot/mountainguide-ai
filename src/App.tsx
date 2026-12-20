@@ -7,7 +7,7 @@ import {
 import { PlannerTab } from '@/components/PlannerTab';
 import { CameraTab } from '@/components/CameraTab';
 import { MapTab } from '@/components/MapTab';
-import { MapProTools } from '@/components/MapProTools';
+
 import { OfflineTab } from '@/components/OfflineTab';
 import { UpgradeModal } from '@/components/UpgradeModal';
 import { Card, SectionTitle, Alert } from '@/components/ui';
@@ -322,7 +322,7 @@ export default function App() {
                 </div>
               ))}
             </Card>
-            <MapProTools lang={lang} gps={gps} trackPoints={[]} trailsOverlay={trailsOverlay} onToggleTrails={() => setTrailsOverlay((v) => !v)} target={navTarget} onSetTarget={setNavTarget} onFlyTo={(pos) => setNavTarget({ lat: pos.lat, lon: pos.lon, name: `${pos.lat.toFixed(4)}, ${pos.lon.toFixed(4)}` })} onCacheOffline={async () => 18} />
+            
             <MapTab lang={lang} />
           </>
         )}
