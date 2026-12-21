@@ -3,7 +3,7 @@ import { langNamesForAI } from '@/i18n';
 
 const GEMINI_DIRECT_URL = [
   'https://',
-  'https://googleapis.com',
+   'generativelanguage' + '.googleapis.com',
   '/v1beta/models/gemini-3.5-flash-lite:generateContent',
 ].join('');
 
