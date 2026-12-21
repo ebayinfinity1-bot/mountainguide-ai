@@ -77,7 +77,7 @@ export async function callGemini(
 
   let res: Response;
   try {
-    if (customKey) {
+     if (customKey && !customKey.startsWith('AQ.')) {
       res = await fetch(GEMINI_DIRECT_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': customKey },
