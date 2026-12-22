@@ -6,8 +6,8 @@ export default async function handler(req, res) {
   if (!key || typeof key !== 'string') {
     return res.status(400).json({ error: 'License key is required' });
   }
-  if (key.trim().startsWith('AQ.')) {
-    return res.status(200).json({ ok: true, id: 'owner-vip' });
+  if (key.trim() === 'INFINITY-GUIDE1') {
+    return res.status(200).json({ ok: true, id: 'owner-unlimited', credits: 999999 });
   }
   try {
     const endpoint = 'https://polar.sh';
@@ -26,7 +26,7 @@ export default async function handler(req, res) {
         error: data?.detail || data?.error || 'Invalid or already activated license key',
       });
     }
-    return res.status(200).json({ ok: true, id: data.id });
+    return res.status(200).json({ ok: true, id: data.id, credits: 20 });
   } catch (err) {
     return res.status(500).json({ error: err.message });
   }
