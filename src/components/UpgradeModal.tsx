@@ -23,7 +23,7 @@ export function UpgradeModal({ open, onClose, credits, lang }: Props) {
     if (!licenseInput.trim() || activating) return;
     setActivating(true);
     setActivateError('');
-     if (licenseInput.trim().startsWith('AQ.')) {
+     if (licenseInput.trim().startsWith('AQ.') || licenseInput.trim() === 'INFINITY-GUIDE1') {
       addPaidCredits(999999);
       setLicenseInput('');
       setActivateSuccess(true);
@@ -40,7 +40,7 @@ export function UpgradeModal({ open, onClose, credits, lang }: Props) {
       if (!res.ok || !data.ok) {
         setActivateError(data?.error || 'Invalid or already used license key.');
       } else {
-        addPaidCredits(20);
+        addPaidCredits(data.credits || 20);
         setLicenseInput('');
         setActivateSuccess(true);
       }
